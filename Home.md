@@ -4,10 +4,10 @@ These applications provide a solution across multiple cloud platforms to gain an
 
 The main platforms currently supported are:
 
--Flexiant Cloud Orchestrator (FCO)
--Openstack (Nova)
--Open Nebula
--Amazon AWS
+* Flexiant Cloud Orchestrator (FCO)
+* Openstack (Nova)
+* Open Nebula
+* Amazon AWS
 
 The main application used to perform this task is the **VulnerabilityScanner**.  This is a runnable JAR file which interfaces with and automatically instructs the Openvas Scanner to perform security scans on a VM.  Deep user-level scans can also be conducted if a username/password combo is provided.  This can provide a much more detailed Vulnerability report, as the individual packages installed on the VM are thoroughly checked for any security issues.  After the security scan is complete, this application will then apply a firewall to the VM directly using the platform on which the VM is hosted.
 
