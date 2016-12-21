@@ -20,6 +20,8 @@ Additional arguments given as the 4th and 5th argument are also supported:
 
 Additionally, if an SSH Key has been set up in the VulnerabilityScanner config file for the platform on which the current VM resides, the password 'useSSHkey' will prompt the VulnerabilityScanner to use the configured SSH Key.
 
+In order to verify the SSH credentials before passing them to the VulnerabilityScanner listener, this JAR will attempt to establish an SSH connection to the given VM I.P using the supplied username/password (if given as arguments).  If these credentials fail, then a only the first three arguments (VM UUID, VM I.P and email address) will be sent to the VulnerabilityScanner listener.
+
 # Config
 
 Inside the FCOExecutable.properties file, two properties can be configured.
