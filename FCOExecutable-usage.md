@@ -2,6 +2,10 @@
 
 FCOExecutable is a runnable JAR file which is used for sending VM information to the VulnerabilityScanner listener.  A config file named "FCOExecutable.properties" should be included in the same directory as the FCOExecutable JAR.
 
+# Requirements
+
+Java 7 JRE
+
 # Usage
 
 The JAR file supports a variables number of arguments.  The first three arguments must always be:
