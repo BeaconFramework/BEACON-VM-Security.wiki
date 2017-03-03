@@ -32,7 +32,7 @@ Inside the FCOExecutable.properties file, two properties can be configured.
 
 **scannerIP** (The I.P in which the VM details will be sent to by the FCOExecutable)
 
-**port** (The port which the FCOExecutable will send to on the scannerIP)
+**port** (The port which the FCOExecutable will send the details to on the scannerIP)
 
 By default, the following ports are configured for each supported platform.
 
@@ -41,3 +41,5 @@ By default, the following ports are configured for each supported platform.
 **8342** Openstack
 
 **8343** Open Nebula
+
+**8344** AWS
