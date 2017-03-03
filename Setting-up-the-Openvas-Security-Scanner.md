@@ -10,9 +10,8 @@ Instead of
 
 Use
 
-`docker run -d -p 443:443 -p 9390:9390 -p 9391:9391 -p 8341:8341 -p 8342:8342 -p 8343:8343 --name openvas mikesplain/openvas`
+`docker run -d -p 443:443 -p 9390:9390 -p 9391:9391 -p 8341:8341 -p 8342:8342 -p 8343:8343 -p 8344:8344 --name openvas mikesplain/openvas`
 
-This allocates ports 8341,8342 and 8343 to the docker image, in addition to 443,9390,9391.
+This allocates ports 8341, 8342, 8343 and 8344 to the docker image, in addition to 443,9390,9391.
 
-These ports are used by the VulnerabilityScanner application when receiving requests from different cloud providers, and need to be opened for this toolset to function correctly.
-
+These ports in the rang 8341-8344 are used by the VulnerabilityScanner application when receiving requests from different cloud providers, and need to be opened for this toolset to function correctly.
