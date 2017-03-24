@@ -26,6 +26,7 @@ Once the firewall config folder is specified inside the scannerConfig.properties
 
 An example email config is shown to illustrate how firewall configs are specified in JSON format:
 
+```JSON
 {
 "name":"email",
 "rules": [  { "name":"pop3", "port":110,"protocol":"TCP","direction":"inbound"},
@@ -33,5 +34,21 @@ An example email config is shown to illustrate how firewall configs are specifie
                         { "name":"imap", "port":143,"protocol":"TCP","direction":"inbound"}
                  ]
 }
-
+```
 The "name" attribute is used for matching firewall tags applied to VMs with the firewall config.
+
+Rules is an array of "Rule" types, used for specifying the firewall rules.  The available attributes for a rule are:
+
+### Name
+The name of the rule
+
+### Port
+The port on which the rule is to active
+
+### Protocol
+
+The protocol on which the rule is to be active (TCP, UDP etc)
+
+### Direction
+
+The direction the rule is to be applied to (inbound/outbound)
