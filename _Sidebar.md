@@ -2,6 +2,6 @@
 
 * [Setting up the OpenVAS scanner](https://github.com/BeaconFramework/BEACON-VM-Security/wiki/Setting-up-the-Openvas-Security-Scanner)
 
-* [Vulnerability Scanner Usage](https://github.com/BeaconFramework/BEACON-VM-Security/wiki/VulnerabilityScanner-Setup)
+* [Vulnerability Scanner Setup](https://github.com/BeaconFramework/BEACON-VM-Security/wiki/VulnerabilityScanner-Setup)
 
 * [FCO Executable Usage](https://github.com/BeaconFramework/BEACON-VM-Security/wiki/FCOExecutable-usage)
