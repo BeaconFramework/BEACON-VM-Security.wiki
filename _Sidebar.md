@@ -6,4 +6,4 @@
 
 * [FCO Executable Usage](https://github.com/BeaconFramework/BEACON-VM-Security/wiki/FCOExecutable-usage)
 
-* [Firewall Config usage] (https://github.com/BeaconFramework/BEACON-VM-Security/wiki/Firewall-Template-Creation)
+* [Firewall Config usage](https://github.com/BeaconFramework/BEACON-VM-Security/wiki/Firewall-Template-Creation)
