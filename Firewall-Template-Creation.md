@@ -19,3 +19,19 @@ During VM creation, a custom (non-default) security group must be applied to the
 ## AWS
 
 A metadata item with the key 'FIREWALL' and the value set to the desired firewall config will be used to apply the firewall template to the VM.
+
+# Creating a Firewall Configuration
+
+Once the firewall config folder is specified inside the scannerConfig.properties folder, firewall configs can be created and used.
+
+An example email config is shown to illustrate how firewall configs are specified in JSON format:
+
+{
+"name":"email",
+"rules": [  { "name":"pop3", "port":110,"protocol":"TCP","direction":"inbound"},
+                        { "name":"smtp", "port":25,"protocol":"TCP","direction":"inbound"},
+                        { "name":"imap", "port":143,"protocol":"TCP","direction":"inbound"}
+                 ]
+}
+
+The "name" attribute is used for matching firewall tags applied to VMs with the firewall config.
