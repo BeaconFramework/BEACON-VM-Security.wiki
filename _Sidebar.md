@@ -1,4 +1,4 @@
-* [Home](https://github.com/BeaconFramework/BEACON-VM-Security/wiki)
+* [Overview](https://github.com/BeaconFramework/BEACON-VM-Security/wiki)
 
 * [Setting up the OpenVAS scanner](https://github.com/BeaconFramework/BEACON-VM-Security/wiki/Setting-up-the-Openvas-Security-Scanner)
 
